@@ -224,7 +224,7 @@
 
     .content {
       padding: 14px 24px 16px;
-      font-size: clamp(28px, 3.4vw, 54px);
+      font-size: clamp(24px, 3vw, 48px);
       line-height: 1.14;
       letter-spacing: -0.03em;
       word-break: break-word;
@@ -571,17 +571,17 @@
     .layout-android .avatar { width: 48px; height: 48px; }
     .layout-android .name { font-size: clamp(15px, 2.5vw, 30px); }
     .layout-android .handle { font-size: clamp(15px, 1.8vw, 23px); }
-    .layout-android .content { font-size: clamp(28px, 3vw, 50px); }
+    .layout-android .content { font-size: clamp(24px, 2.7vw, 45px); }
 
     .layout-iphone .avatar { width: 48px; height: 48px; }
     .layout-iphone .name { font-size: clamp(15px, 2.7vw, 33px); }
     .layout-iphone .handle { font-size: clamp(16px, 2vw, 25px); }
-    .layout-iphone .content { font-size: clamp(30px, 3.2vw, 54px); }
+    .layout-iphone .content { font-size: clamp(25px, 2.9vw, 48px); }
 
     .layout-web .avatar { width: 48px; height: 48px; }
     .layout-web .name { font-size: clamp(15px, 2.6vw, 31px); }
     .layout-web .handle { font-size: clamp(15px, 1.9vw, 24px); }
-    .layout-web .content { font-size: clamp(28px, 3.1vw, 52px); }
+    .layout-web .content { font-size: clamp(24px, 2.8vw, 46px); }
 
     @media (max-width: 1100px) {
       .controls-grid {
@@ -684,19 +684,17 @@
 
               <div class="head-text">
                 <div class="name-row">
-                  <div id="namePreview" class="name">Benfei Tech</div>
+                  <div id="namePreview" class="name">Cristiano Ronaldo</div>
 
                   <div id="verifiedPreview" class="verified" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet" shape-rendering="geometricPrecision" aria-label="Verified account" role="img">
-                      <g>
-                        <path d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.918-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.337 2.25c-.416-.165-.866-.25-1.336-.25-2.21 0-3.918 1.792-3.918 4 0 .495.084.965.238 1.4-1.273.65-2.148 2.02-2.148 3.6 0 1.46.74 2.746 1.867 3.49-.035.33-.053.664-.053 1.002 0 2.21 1.71 4 3.918 4 .51 0 1.002-.1 1.46-.282.54.912 1.523 1.518 2.613 1.518 1.09 0 2.073-.606 2.613-1.518.458.182.95.282 1.46.282 2.21 0 3.918-1.79 3.918-4 0-.338-.018-.672-.053-1.002 1.127-.744 1.867-2.03 1.867-3.49z" fill="#1D9BF0"></path>
-                        <path d="M16.145 9.005l-5.042 5.04-2.146-2.146c-.39-.39-1.024-.39-1.414 0-.39.39-.39 1.024 0 1.414l2.853 2.853c.195.196.45.294.707.294s.512-.098.707-.293l5.75-5.75c.39-.39.39-1.024 0-1.414-.39-.39-1.024-.39-1.415 0z" fill="#FFF"></path>
-                      </g>
+                    <svg viewBox="0 0 24 24" width="24" height="24" preserveAspectRatio="xMidYMid meet" shape-rendering="geometricPrecision" aria-label="Verified account" role="img">
+                      <path d="M12.000 1.300 L12.279 1.331 L12.554 1.420 L12.822 1.559 L13.079 1.737 L13.325 1.937 L13.561 2.143 L13.791 2.338 L14.018 2.507 L14.247 2.639 L14.485 2.727 L14.734 2.770 L14.999 2.770 L15.280 2.737 L15.577 2.683 L15.884 2.623 L16.198 2.572 L16.509 2.547 L16.810 2.560 L17.093 2.620 L17.350 2.734 L17.577 2.900 L17.770 3.114 L17.932 3.369 L18.066 3.651 L18.179 3.947 L18.281 4.244 L18.382 4.528 L18.494 4.788 L18.627 5.017 L18.788 5.212 L18.983 5.373 L19.212 5.506 L19.472 5.618 L19.756 5.719 L20.053 5.821 L20.349 5.934 L20.631 6.068 L20.886 6.230 L21.100 6.423 L21.266 6.650 L21.380 6.907 L21.440 7.190 L21.453 7.491 L21.428 7.802 L21.377 8.116 L21.317 8.423 L21.263 8.720 L21.230 9.001 L21.230 9.266 L21.273 9.515 L21.361 9.753 L21.493 9.982 L21.662 10.209 L21.857 10.439 L22.063 10.675 L22.263 10.921 L22.441 11.178 L22.580 11.446 L22.669 11.721 L22.700 12.000 L22.669 12.279 L22.580 12.554 L22.441 12.822 L22.263 13.079 L22.063 13.325 L21.857 13.561 L21.662 13.791 L21.493 14.018 L21.361 14.247 L21.273 14.485 L21.230 14.734 L21.230 14.999 L21.263 15.280 L21.317 15.577 L21.377 15.884 L21.428 16.198 L21.453 16.509 L21.440 16.810 L21.380 17.093 L21.266 17.350 L21.100 17.577 L20.886 17.770 L20.631 17.932 L20.349 18.066 L20.053 18.179 L19.756 18.281 L19.472 18.382 L19.212 18.494 L18.983 18.627 L18.788 18.788 L18.627 18.983 L18.494 19.212 L18.382 19.472 L18.281 19.756 L18.179 20.053 L18.066 20.349 L17.932 20.631 L17.770 20.886 L17.577 21.100 L17.350 21.266 L17.093 21.380 L16.810 21.440 L16.509 21.453 L16.198 21.428 L15.884 21.377 L15.577 21.317 L15.280 21.263 L14.999 21.230 L14.734 21.230 L14.485 21.273 L14.247 21.361 L14.018 21.493 L13.791 21.662 L13.561 21.857 L13.325 22.063 L13.079 22.263 L12.822 22.441 L12.554 22.580 L12.279 22.669 L12.000 22.700 L11.721 22.669 L11.446 22.580 L11.178 22.441 L10.921 22.263 L10.675 22.063 L10.439 21.857 L10.209 21.662 L9.982 21.493 L9.753 21.361 L9.515 21.273 L9.266 21.230 L9.001 21.230 L8.720 21.263 L8.423 21.317 L8.116 21.377 L7.802 21.428 L7.491 21.453 L7.190 21.440 L6.907 21.380 L6.650 21.266 L6.423 21.100 L6.230 20.886 L6.068 20.631 L5.934 20.349 L5.821 20.053 L5.719 19.756 L5.618 19.472 L5.506 19.212 L5.373 18.983 L5.212 18.788 L5.017 18.627 L4.788 18.494 L4.528 18.382 L4.244 18.281 L3.947 18.179 L3.651 18.066 L3.369 17.932 L3.114 17.770 L2.900 17.577 L2.734 17.350 L2.620 17.093 L2.560 16.810 L2.547 16.509 L2.572 16.198 L2.623 15.884 L2.683 15.577 L2.737 15.280 L2.770 14.999 L2.770 14.734 L2.727 14.485 L2.639 14.247 L2.507 14.018 L2.338 13.791 L2.143 13.561 L1.937 13.325 L1.737 13.079 L1.559 12.822 L1.420 12.554 L1.331 12.279 L1.300 12.000 L1.331 11.721 L1.420 11.446 L1.559 11.178 L1.737 10.921 L1.937 10.675 L2.143 10.439 L2.338 10.209 L2.507 9.982 L2.639 9.753 L2.727 9.515 L2.770 9.266 L2.770 9.001 L2.737 8.720 L2.683 8.423 L2.623 8.116 L2.572 7.802 L2.547 7.491 L2.560 7.190 L2.620 6.907 L2.734 6.650 L2.900 6.423 L3.114 6.230 L3.369 6.068 L3.651 5.934 L3.947 5.821 L4.244 5.719 L4.528 5.618 L4.788 5.506 L5.017 5.373 L5.212 5.212 L5.373 5.017 L5.506 4.788 L5.618 4.528 L5.719 4.244 L5.821 3.947 L5.934 3.651 L6.068 3.369 L6.230 3.114 L6.423 2.900 L6.650 2.734 L6.907 2.620 L7.190 2.560 L7.491 2.547 L7.802 2.572 L8.116 2.623 L8.423 2.683 L8.720 2.737 L9.001 2.770 L9.266 2.770 L9.515 2.727 L9.753 2.639 L9.982 2.507 L10.209 2.338 L10.439 2.143 L10.675 1.937 L10.921 1.737 L11.178 1.559 L11.446 1.420 L11.721 1.331 Z" fill="#1D9BF0"></path>
+                      <path d="M7.15 12.15 10.15 15.1 16.9 8.45" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
                     </svg>
                   </div>
                 </div>
 
-                <div id="handlePreview" class="handle">@benfei</div>
+                <div id="handlePreview" class="handle">@Christiano</div>
               </div>
 
               <div class="menu" aria-hidden="true">
@@ -708,7 +706,7 @@
               </div>
             </div>
 
-            <div id="contentPreview" class="content">Benfei Tech is the best</div>
+            <div id="contentPreview" class="content">Benfei Tech is my best fan</div>
 
             <div class="meta">
               <span id="timePreview">12:35pm</span>
@@ -814,12 +812,12 @@
 
           <div class="control-box">
             <label for="displayName">Name</label>
-            <input id="displayName" type="text" value="Benfei Tech" />
+            <input id="displayName" type="text" value="Cristiano Ronaldo" />
           </div>
 
           <div class="control-box">
             <label for="handle">Username</label>
-            <input id="handle" type="text" value="@benfei" />
+            <input id="handle" type="text" value="@Christiano" />
           </div>
 
           <div class="control-box">
@@ -833,7 +831,7 @@
 
           <div class="control-box full">
             <label for="postContent">Post content</label>
-            <textarea id="postContent">Benfei Tech is the best</textarea>
+            <textarea id="postContent">Benfei Tech is my best fan</textarea>
           </div>
 
           <div class="control-box">
@@ -931,7 +929,7 @@
 
     function normalizeHandle(value) {
       const trimmed = String(value || '').trim();
-      if (!trimmed) return '@benfei';
+      if (!trimmed) return '@Christiano';
       return trimmed.startsWith('@') ? trimmed : `@${trimmed}`;
     }
 
@@ -1035,12 +1033,12 @@
       els.fileName.textContent = 'No file chosen';
 
       els.imageUrl.value = defaultImageUrl;
-      els.displayName.value = 'Benfei Tech';
-      els.handle.value = '@benfei';
+      els.displayName.value = 'Cristiano Ronaldo';
+      els.handle.value = '@Christiano';
       els.verifiedToggle.checked = true;
       els.themeType.value = 'light';
       els.layoutType.value = 'android';
-      els.postContent.value = 'Benfei Tech is the best';
+      els.postContent.value = 'Benfei Tech is my best fan';
       els.timeText.value = '12:35pm';
       els.dateText.value = 'April 20, 2026';
       els.sourceText.value = 'Twitter for Android';
